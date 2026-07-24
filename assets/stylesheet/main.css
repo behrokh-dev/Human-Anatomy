@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply flex flex-col justify-center items-center min-h-screen bg-[#b1c4c9] bg-[linear-gradient(rgba(0,150,160,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(0,150,160,0.06)_1px,transparent_1px)] bg-[size:40px_40px];
+  }
+}
+
+@layer components {
+  .label {
+    @apply font-mono mb-10  my-10  text-5xl tracking-widest text-center text-[rgba(0,130,150,0.9)];
+  }
+  .frame {
+    @apply bg-[#b89781] p-6 rounded-[20px] shadow-[0_10px_40px_rgba(0,130,150,0.486),0_0_0_1px_rgba(0,149,160,0.293)];
+  }
+  .box {
+    @apply bg-[#6d7a83] relative w-82.5 h-125 rounded-xl overflow-hidden cursor-none shadow-[0_0_30px_rgba(0,0,0,0.1),inset_0_0_40px_rgba(0,0,0,0.08)];
+  }
+  .img1 {
+    @apply w-82.5 h-125 absolute top-0 left-0 *:w-full *:h-full *:object-contain;
+  }
+  .img2 {
+    @apply w-82.5 h-125 absolute top-0 left-0 *:w-full *:h-full *:object-contain [clip-path:circle(0_at_0_0)] transition-[clip-path] duration-80 ease-out *:filter-[brightness(1.3)contrast(1.2)hue-rotate(160deg)saturate(1.5)];
+  }
+  .xray-ring {
+    @apply absolute w-25 h-25 top-0 left-0 opacity-0 rounded-[50%] shadow-[0_0_15px_rgba(0,130,150,0.5),inset_0_0_15px_rgba(0,130,150,0.3)] pointer-events-none -translate-x-1/2 -translate-y-1/2 [transition:left_0.08s_ease-out,top_0.08s_ease-out,opacity_0.15s_ease];
+  }
+  .corner {
+    @apply absolute w-3.5 h-3.5 pointer-events-none z-10;
+  }
+  .corner-tl {
+    @apply top-1.5 left-1.5 border-t-2 border-l-2 border-[rgba(0,221,255,0.9)];
+  }
+  .corner-tr {
+    @apply top-1.5 right-1.5 border-t-2 border-r-2 border-[rgba(0,221,255,0.9)];
+  }
+  .corner-bl {
+    @apply bottom-1.5 left-1.5 border-b-2 border-l-2 border-[rgba(0,221,255,0.9)];
+  }
+  .corner-br {
+    @apply bottom-1.5 right-1.5 border-b-2 border-r-2 border-[rgba(0,221,255,0.9)];
+  }
+  .footer {
+    @apply min-h-[28vh] mx-auto py-6 flex flex-col mt-20 mb-10 items-center gap-3 md:gap-4 bg-linear-to-b from-[rgba(184,246,255,0.9)] to-[rgb(243,253,255)] border border-[rgba(0,221,255,0.9)] rounded-[30px] backdrop-blur-lg w-[80%] md:w-[60%] max-w-90 shadow-[0_0_25px_rgba(255,198,159,.25),0_20px_60px_rgba(115,32,79,.2)];
+  }
+  .icon {
+    @apply w-10 h-10 flex items-center justify-center rounded-full bg-[rgba(146,189,195,0.9)] text-[rgba(0,130,150,0.9)] text-xl transition-all duration-300 hover:bg-[rgba(21,142,160,0.9)] hover:text-white hover:-translate-y-0.5;
+  }
+}
+
+@keyframes blobBg {
+  0% {
+    border-radius: 60% 40% 55% 45% / 70% 30% 70% 30%;
+  }
+  33% {
+    border-radius: 40% 60% 45% 55% / 30% 70% 30% 70%;
+  }
+  66% {
+    border-radius: 55% 45% 60% 40% / 50% 50% 40% 60%;
+  }
+  100% {
+    border-radius: 60% 40% 55% 45% / 70% 30% 70% 30%;
+  }
+}
+
+@keyframes blobImg {
+  0% {
+    border-radius: 56% 44% 55% 45% / 79% 14% 86% 21%;
+  }
+  33% {
+    border-radius: 44% 56% 45% 55% / 21% 86% 14% 79%;
+  }
+  66% {
+    border-radius: 60% 40% 50% 50% / 50% 60% 40% 50%;
+  }
+  100% {
+    border-radius: 56% 44% 55% 45% / 79% 14% 86% 21%;
+  }
+}
+
+.blob-bg {
+  animation: blobBg 6s ease-in-out infinite;
+}
+
+.blob-img {
+  animation: blobImg 6s ease-in-out infinite;
+}
+
+/* npx @tailwindcss/cli -i ./src/assets/stylesheet/main.css -o ./src/assets/stylesheet/output.css --watch */
