@@ -9,6 +9,7 @@ https://behrokh-dev.github.io/Human-Anatomy/
 
 ## 📸 Preview
 <img width="1919" height="865" alt="Image" src="https://github.com/user-attachments/assets/e77cd739-a969-48af-86c2-8eaaf4677893" />
+<img width="1919" height="865" alt="Image" src="https://github.com/user-attachments/assets/8227705c-4bbf-46ec-b1ad-be2c4a50b402" />
 
 ---
 
