@@ -1,4 +1,4 @@
-# 🖱️ Human Anatomy - Mouse Events Playground
+# 🫀 Human Anatomy - Mouse Events Playground
 
 An interactive mini project built with **JavaScript** and **Tailwind CSS** to demonstrate how different **Mouse Events** work in a real-world UI.
 
@@ -8,8 +8,9 @@ https://behrokh-dev.github.io/Human-Anatomy/
 ---
 
 ## 📸 Preview
-<img width="1919" height="865" alt="Image" src="https://github.com/user-attachments/assets/e77cd739-a969-48af-86c2-8eaaf4677893" />
+
 <img width="1919" height="865" alt="Image" src="https://github.com/user-attachments/assets/8227705c-4bbf-46ec-b1ad-be2c4a50b402" />
+<img width="1919" height="665" alt="Image" src="https://github.com/user-attachments/assets/9768ee71-4b92-401b-a982-8b2566366381" />
 
 ---
 
